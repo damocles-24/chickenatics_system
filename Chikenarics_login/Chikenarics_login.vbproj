@@ -1,0 +1,384 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{D91DA26A-58BD-42D6-B2F4-C4481BC9F686}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <StartupObject>Chikenarics_login.frm_login</StartupObject>
+    <RootNamespace>Chikenarics_login</RootNamespace>
+    <AssemblyName>Chikenarics_login</AssemblyName>
+    <FileAlignment>512</FileAlignment>
+    <MyType>WindowsFormsWithCustomSubMain</MyType>
+    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <PublishUrl>C:\Users\A C E R\Desktop\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>Chikenarics_login.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DocumentationFile>Chikenarics_login.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionExplicit>On</OptionExplicit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionCompare>Binary</OptionCompare>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionStrict>Off</OptionStrict>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionInfer>On</OptionInfer>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'">
+    <DebugSymbols>true</DebugSymbols>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\x64\Debug\</OutputPath>
+    <DocumentationFile>Chikenarics_login.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+    <Prefer32Bit>true</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x64'">
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\x64\Release\</OutputPath>
+    <DocumentationFile>Chikenarics_login.xml</DocumentationFile>
+    <Optimize>true</Optimize>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+    <Prefer32Bit>true</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.ReportSource, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="CrystalDecisions.Shared, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="CrystalDecisions.Windows.Forms, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="FlashControlV71, Version=1.0.3187.32366, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="MySql.Data, Version=6.9.8.0, Culture=neutral, PublicKeyToken=c5687fc88969c44d, processorArchitecture=MSIL">
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\MySQL\MySQL Connector NET 9.3\MySql.Data.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.DirectoryServices" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Windows.Forms.DataVisualization" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Drawing" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Windows.Forms" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+    <Import Include="System.Threading.Tasks" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="dsSales.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dsSales.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="dsSales.vb">
+      <DependentUpon>dsSales.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="frm_addrecipes.Designer.vb">
+      <DependentUpon>frm_addrecipes.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frm_addrecipes.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_login.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_login.Designer.vb">
+      <DependentUpon>frm_login.vb</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_manageproducts.Designer.vb">
+      <DependentUpon>frm_manageproducts.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frm_manageproducts.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_orderqty.Designer.vb">
+      <DependentUpon>frm_orderqty.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frm_orderqty.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_addusers.Designer.vb">
+      <DependentUpon>frm_addusers.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frm_addusers.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_admindashboard.Designer.vb">
+      <DependentUpon>frm_admindashboard.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frm_admindashboard.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_staffdashboard.Designer.vb">
+      <DependentUpon>frm_staffdashboard.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frm_staffdashboard.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_forgotpass.Designer.vb">
+      <DependentUpon>frm_forgotpass.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frm_forgotpass.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_createorder.Designer.vb">
+      <DependentUpon>frm_createorder.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frm_createorder.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_inventory.Designer.vb">
+      <DependentUpon>frm_inventory.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frm_inventory.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_queuenumberingdisplay.Designer.vb">
+      <DependentUpon>frm_queuenumberingdisplay.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frm_queuenumberingdisplay.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_recipes.Designer.vb">
+      <DependentUpon>frm_recipes.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frm_recipes.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_salesreport.Designer.vb">
+      <DependentUpon>frm_salesreport.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frm_salesreport.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_stockinitems.Designer.vb">
+      <DependentUpon>frm_stockinitems.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frm_stockinitems.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_addProducts.Designer.vb">
+      <DependentUpon>frm_addProducts.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frm_addProducts.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_stockoutitems.Designer.vb">
+      <DependentUpon>frm_stockoutitems.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frm_stockoutitems.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_userlogs.Designer.vb">
+      <DependentUpon>frm_userlogs.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frm_userlogs.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IManageStockItems.vb" />
+    <Compile Include="ModuleFormHelpers.vb" />
+    <Compile Include="ModuleQueue.vb" />
+    <Compile Include="ModuleStockin.vb" />
+    <Compile Include="mod_session.vb" />
+    <Compile Include="mod_textboxextensions.vb" />
+    <Compile Include="mod_userlogs.vb" />
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="PrinterModule.vb" />
+    <Compile Include="txt_productName.vb" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="frm_addrecipes.resx">
+      <DependentUpon>frm_addrecipes.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_login.resx">
+      <DependentUpon>frm_login.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_manageproducts.resx">
+      <DependentUpon>frm_manageproducts.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_orderqty.resx">
+      <DependentUpon>frm_orderqty.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_addusers.resx">
+      <DependentUpon>frm_addusers.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_admindashboard.resx">
+      <DependentUpon>frm_admindashboard.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_staffdashboard.resx">
+      <DependentUpon>frm_staffdashboard.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_forgotpass.resx">
+      <DependentUpon>frm_forgotpass.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_createorder.resx">
+      <DependentUpon>frm_createorder.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_inventory.resx">
+      <DependentUpon>frm_inventory.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_queuenumberingdisplay.resx">
+      <DependentUpon>frm_queuenumberingdisplay.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_recipes.resx">
+      <DependentUpon>frm_recipes.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_salesreport.resx">
+      <DependentUpon>frm_salesreport.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_stockinitems.resx">
+      <DependentUpon>frm_stockinitems.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_addProducts.resx">
+      <DependentUpon>frm_addProducts.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_stockoutitems.resx">
+      <DependentUpon>frm_stockoutitems.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_userlogs.resx">
+      <DependentUpon>frm_userlogs.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="dsSales.xsc">
+      <DependentUpon>dsSales.xsd</DependentUpon>
+    </None>
+    <None Include="dsSales.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dsSales.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="dsSales.xss">
+      <DependentUpon>dsSales.xsd</DependentUpon>
+    </None>
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Service References\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{C0C07587-41A7-46C8-8FBD-3F9C8EBE2DDC}" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.5">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.5 %28x86 and x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\hidden %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\hidden.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\eye %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\eye %282%29.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
